@@ -16,6 +16,8 @@ Speedflow use some opensource packages to run, just install speedtest-cli and cu
 Onde you have all the files, just give installer permissions and run:
 
 `cd speedflow-X-X`
+
 `chmod +x ./installer.sh`
+
 `./installer.sh`
 
