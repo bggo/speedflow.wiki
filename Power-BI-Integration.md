@@ -28,7 +28,7 @@ In speedflow config file, set the the configuration bellow:
 
 and your URL 
 
-REST_PBI="<YOUR-PUSH-URL>"
+`REST_PBI="YOUR-PUSH-URL"`
 
 Now your done with the configuration, and you can play with your new dataset into PowerBi.
 
