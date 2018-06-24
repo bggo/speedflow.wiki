@@ -2,7 +2,7 @@
 If you need a more robust way to see the results, follow the steps bellow.
 
 # Create a Streaming Dataset on Powerbi
-After login in your account and go to yout Workspace flow the steps bellow:
+After login in your account and go to your Workspace and follow this steps:
 
 `**CREATE -> Streaming Dataset -> APT -> Next**`
 
