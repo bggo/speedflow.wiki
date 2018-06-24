@@ -4,7 +4,7 @@ Once you have speedflow installed, the first thing you need is to configure it.
 # Configuration file
 The only config file for speedflow is config in the root of your installation. (Note if you change it before install, the paths bellow are not the same)
 
-`# /opt/speedflow/`
+`# /opt/speedflow/config`
 
 # Config file excplanation
 
